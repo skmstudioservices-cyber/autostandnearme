@@ -1,0 +1,69 @@
+{
+  "origin": "https://autostandnearme.pages.dev",
+  "siteName": "Auto Stands Near Me",
+  "slug": "auto-rickshaw-stand-and-fare-guide",
+  "categoryLabel": "auto-rickshaw stand",
+  "kicker": "Local auto-rickshaw travel",
+  "title": "Finding an Auto Stand Near You: Fare, Route, Meter and Passenger Safety Checks",
+  "description": "Find an auto-rickshaw stand and prepare for a trip with checks for route, fare, meter use, luggage, pickup points and safe boarding.",
+  "intro": "An auto stand map pin helps identify a pickup area, but it does not guarantee a driver, fare or route. Confirm the destination and fare before boarding, and follow local transport rules where metered or regulated fares apply.",
+  "guideCardTitle": "Auto stand guide: pickup, fare and safe travel",
+  "guideCardDescription": "Confirm the pickup point and fare before setting off in an auto-rickshaw.",
+  "sections": [
+    {
+      "heading": "Confirm the route and pickup point",
+      "body": "An auto stand may serve a local market, station, bus terminal or residential area. Check the exact entrance and whether vehicles wait at a designated rank or roadside bay. Tell the driver your destination clearly and confirm whether the trip is direct or shared before placing luggage in the vehicle.",
+      "points": [
+        "Use the designated stand or pickup area where available.",
+        "Confirm the destination and any intermediate stops.",
+        "Ask whether the auto is shared or exclusive.",
+        "Keep luggage secure and avoid blocking the driver's view."
+      ]
+    },
+    {
+      "heading": "Agree on the fare and payment",
+      "body": "Fare systems vary by city and state. Some places use meters, prepaid counters, regulated fare charts or negotiated fares. Confirm the applicable method before departure and ask about waiting time, luggage or night charges where local rules permit them. Keep a receipt when available.",
+      "points": [
+        "Ask whether the meter, prepaid counter or regulated fare applies.",
+        "Confirm the fare before the trip if no meter is used.",
+        "Check accepted payment methods and extra charges.",
+        "Do not accept a fare that is unclear or changes without explanation."
+      ]
+    },
+    {
+      "heading": "Travel safely and verify local rules",
+      "body": "Use a well-lit pickup point and confirm the vehicle details where practical. Do not board an overloaded vehicle and keep children seated. For lost property, disputes or safety concerns, use the local transport authority or police channel rather than confronting a driver in an unsafe location.",
+      "points": [
+        "Check passenger capacity and basic vehicle condition.",
+        "Keep belongings with you and note the route.",
+        "Use official complaint channels for fare or safety problems.",
+        "Follow local rules for auto-rickshaw stands and restricted routes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do all auto-rickshaws use a meter?",
+      "a": "Meter rules and practice vary by city and state. Check the local transport authority's current fare method and confirm it with the driver before departure."
+    },
+    {
+      "q": "How should I agree on an auto-rickshaw fare?",
+      "a": "Confirm the destination, meter or prepaid rule, waiting charges and any permitted extras before boarding. Ask for a receipt where available."
+    },
+    {
+      "q": "Can an auto-rickshaw carry more passengers than its listed capacity?",
+      "a": "No. Follow the vehicle's permitted passenger capacity and local rules. Do not travel in an overloaded vehicle."
+    },
+    {
+      "q": "Does a stand listing verify a driver's permit?",
+      "a": "No. A directory pin indicates a reported stand location, not a driver licence, permit, vehicle fitness or live availability."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Parivahan Sewa",
+      "url": "https://parivahan.gov.in/",
+      "note": "Official vehicle and transport service information."
+    }
+  ]
+}
