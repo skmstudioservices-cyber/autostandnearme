@@ -65,5 +65,66 @@
       "url": "https://parivahan.gov.in/",
       "note": "Official vehicle and transport service information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "auto-rickshaw-stand-fare-route-and-boarding-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "auto-rickshaw stand",
+      "title": "Finding an Auto-Rickshaw Stand: Fare, Route and Boarding Checks",
+      "description": "A practical guide to choosing an auto-rickshaw pickup point, confirming the destination and fare, and boarding safely.",
+      "intro": "An auto-rickshaw stand listing helps you find a possible pickup location, but it cannot guarantee a vehicle, route or fare. Use a safe designated pickup point, confirm the trip details before boarding and follow local transport rules.",
+      "sections": [
+        {
+          "heading": "Choose the correct stand and destination",
+          "body": "A stand may serve particular routes or neighbourhoods, and nearby pickup points can be on different sides of a road. Check the destination served and confirm that the stand is accessible from your direction. Do not board from a live traffic lane or an unsafe roadside location.",
+          "points": [
+            "Confirm the pickup point and destination before approaching.",
+            "Check the correct side of the road and a safe boarding area.",
+            "Ask whether the ride is shared or private."
+          ]
+        },
+        {
+          "heading": "Agree the fare and payment method",
+          "body": "Fare practices can vary by city, route, distance, meter rules and local regulation. Confirm the expected fare and whether the meter will be used before starting. If there is a disagreement, use a recognised transport or complaint channel rather than arguing in traffic.",
+          "points": [
+            "Ask whether the fare is metered, fixed or shared.",
+            "Confirm the total price and payment method before departure.",
+            "Keep a payment record for app-based or digital transactions."
+          ]
+        },
+        {
+          "heading": "Board safely and keep belongings secure",
+          "body": "Check that the vehicle appears roadworthy and has space within its permitted capacity. Sit securely, keep hands and belongings inside and avoid overloading. For an unfamiliar trip, share the route or destination with someone you trust and use a map to follow the journey.",
+          "points": [
+            "Do not accept overloading or unsafe seating.",
+            "Keep valuables secure and avoid distracting the driver.",
+            "Decline a vehicle that appears unsafe or unsuitable."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does an auto stand map show live vehicle availability?",
+          "a": "No. Availability changes. Use the pin as a location reference and confirm at the stand."
+        },
+        {
+          "q": "Should I agree the auto fare before boarding?",
+          "a": "Yes. Confirm whether the ride is metered, fixed or shared, along with the destination and payment method."
+        },
+        {
+          "q": "Can all auto-rickshaws carry the same number of passengers?",
+          "a": "No. Capacity and local rules depend on the vehicle and jurisdiction. Avoid overloaded rides."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Parivahan Sewa",
+          "url": "https://parivahan.gov.in/",
+          "note": "Official vehicle and transport service information."
+        }
+      ]
+    }
   ]
 }
